@@ -1,27 +1,35 @@
-# GitHub Profile README Draft
+# GitHub Profile README Draft — Richardsyops
 
-This file is a draft. GitHub displays a profile README only when a public repository exists with the exact same name as the account username (richardsyops) and contains a root-level README.md. That repository does not currently appear in the connected repository list, so this cannot be published from the existing portfolio repository alone.
+This is a draft for the public GitHub profile README. GitHub displays it only when a public repository exists with the exact same name as the account username, richardsyops, and contains a root-level README.md.
 
-# Hi, I'm Dauntless Dev
+# Hi, I'm Richardsyops
 
 I'm a software engineering student focused on building practical web applications and digital tools.
 
-### What I'm working with
+## What I'm working with
+
 - Frontend: HTML, CSS, JavaScript
 - Backend: Python, FastAPI
 - Data and services: SQLite, Firebase
 - Tools: Git, GitHub, VS Code
 
-### Selected projects
-- [Multi-LLM Unified Workspace](https://github.com/richardsyops/Multi-LLM-Unified-Workspace) — a FastAPI application exploring a shared workspace for multiple LLM providers.
-- [JAMB CBT Simulator](https://github.com/richardsyops/jamb-cbt-practice) — a browser-based exam practice application.
-- [Nkiru's Kitchen](https://github.com/richardsyops/Nkiru-s-Kitchen) — a multi-page restaurant website concept.
-- [Portfolio](https://richardsyops.github.io) — selected projects and case studies.
+## Selected projects
 
-### Current focus
-Building stronger foundations in JavaScript, backend development, databases, testing, and deployment.
+- **Multi-LLM Unified Workspace** — a FastAPI application exploring a unified interface for multiple model providers.
+- **JAMB CBT Simulator** — a browser-based practice application with question navigation and timed sessions.
+- **Nkiru's Kitchen** — a responsive multi-page restaurant website concept.
+- **Voidwalker** — a multi-page frontend project focused on interaction and responsive behavior.
 
-### Connect
-- GitHub: [@richardsyops](https://github.com/richardsyops)
+## Current focus
 
-I value practical problem-solving, clear documentation, and honest engineering.
+- Strengthening JavaScript and backend fundamentals
+- Writing better tests and documentation
+- Improving security and reliability
+- Building software around real user problems
+
+## Links
+
+- Portfolio: https://richardsyops.github.io
+- GitHub: https://github.com/richardsyops
+
+I value clear problem-solving, honest documentation, and steady improvement. Some projects are prototypes and are labelled accordingly.
