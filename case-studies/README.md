@@ -20,11 +20,11 @@ These summaries are written to be credible rather than promotional. They describ
 
 **What it is:** A browser-based CBT practice application with subject selection, timed practice, question navigation, answer selection, flagging, and review.
 
-**Known implementation:** HTML, CSS, and JavaScript; 60 questions across English, Mathematics, Physics, and Chemistry; a 120-minute timer; browser localStorage for candidate profiles.
+**Known implementation:** HTML, CSS, and JavaScript; 60 sample questions across English, Mathematics, Physics, and Chemistry; a 120-minute timer; browser-local candidate profiles; session-scoped attempt recovery; a tested scoring core; and a service worker that caches the app shell after the first successful online visit.
 
 **Engineering work:** State management in the browser, timed interactions, question navigation, answer tracking, and result presentation.
 
-**Current caveat:** The 400-point result is a normalized practice score, not official JAMB scoring. Candidate profiles are stored locally and are not secure authentication. The question bank and answer keys need academic review.
+**Current caveat:** The 400-point result is a normalized practice score, not official JAMB scoring. Candidate profiles are stored locally and are not secure authentication. The question bank and answer keys need academic review. Attempt recovery is limited to the same browser tab session, and offline use requires an initial successful load on HTTPS or localhost.
 
 **Evidence to add:** Screenshots of setup, exam screen, flagged-question review, and result screen; test cases for full and zero scores; reviewed question/answer source.
 
