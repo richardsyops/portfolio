@@ -11,6 +11,8 @@ Dauntless Dev builds practical web applications, software tools, and workflow au
 - [LinkedIn profile copy](career/linkedin-profile.md)
 - [GitHub profile README draft](career/github-profile-readme.md)
 - [SaaS discovery plan](product/saas-discovery.md)
+- [Customer interview guide](product/interview-guide.md)
+- [Pilot validation scorecard](product/pilot-scorecard.md)
 - [Technical growth roadmap](learning/technical-roadmap.md)
 
 ## Important
