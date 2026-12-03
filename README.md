@@ -35,6 +35,9 @@ The focus is web development and useful software. Visual design supports the wor
 - [Content engine](content/richardsyops-content-engine.md)
 - [Weekly execution system](operations/weekly-execution-system.md)
 
+## Working templates
+- [CSV tracker templates](templates/README.md)
+
 ## Current priorities
 
 1. Test and document existing portfolio projects.
