@@ -62,4 +62,5 @@ The focus is web development and useful software. Visual design supports the wor
 This is a planning and portfolio-content repository. Project descriptions must distinguish implemented features from prototypes and planned work. No project should be described as production-ready or independently verified until tested.
 
 ## Public identity
-Richardsyops — https://github.com/richardsyops
+- Portfolio: https://richardsyops.github.io
+- GitHub: https://github.com/richardsyops
