@@ -64,12 +64,12 @@ All four project PRs remain open drafts. No project PR was merged as part of thi
 **Decision:** keep it labelled as an independent practice simulator. Manual checks still need to cover timer boundaries, reload/recovery, full and zero scores, question accuracy, and mobile use.
 
 #### Nkiru's Kitchen
+- The current default branch is still the earlier single-page landing-page concept.
 - The open PR #3 contains separate Home, Menu, Story, Contact, and Order pages; menu filtering; a local basket; quantity limits; a copyable order summary; and browser-side safeguards.
 - Its PR explicitly states that the business is fictional, prices and details are sample content, and no backend, payment, delivery, or real order submission exists.
 - The latest GitHub Actions run passed after earlier failed runs on previous commits.
-- The existing default-branch README is older and describes a simpler landing-page concept. The PR branch contains an updated README and should be the documentation source after review.
 
-**Decision:** present it as a fictional restaurant website concept, not a live client project or working ordering platform. Review remote image licensing/attribution before commercial reuse.
+**Decision:** present it as a fictional restaurant website concept, not a live client project or working ordering platform. The portfolio's case-study accuracy correction is in [PR #6](https://github.com/richardsyops/richardsyops.github.io/pull/6), with CI passed; browser review remains pending. Review remote image licensing/attribution before commercial reuse.
 
 #### Voidwalker website
 - The open PR #2 fixes the shared JavaScript path, improves keyboard/Escape-aware mobile navigation, removes the fake contact flow, replaces placeholder project links, removes unsupported skill percentages, and adds quality checks.
@@ -79,7 +79,7 @@ All four project PRs remain open drafts. No project PR was merged as part of thi
 **Decision:** use the PR branch as the review candidate, then manually test all six pages at mobile and desktop widths.
 
 #### Family Location Tracker
-- The public repository tree currently has no root README, no visible test suite, and no GitHub Actions workflow.
+- The linked public repository is `Team-Daredevil/Family-location-tracker-`. Its checked-in tree currently has no root README, no visible test suite, and no GitHub Actions workflow.
 - The checked-in `database.rules.json` still contains the literal `PASTE_ADMIN_UID_HERE` in admin-only read/write conditions. If those exact rules are deployed unchanged, the admin approval workflow will not function as intended.
 - The rules allow approved users to read the shared `locations` collection, while each approved user writes their own location record. This is a sensitive access boundary and needs deliberate consent and threat review.
 - The location client starts continuous geolocation watching and writes coordinates, accuracy, name, and timestamps. The current source review did not establish a tested stop-sharing/cleanup lifecycle.
@@ -87,12 +87,15 @@ All four project PRs remain open drafts. No project PR was merged as part of thi
 **Decision:** hold the project out of active promotion. Confirm the actual deployed Firebase rules in the Firebase console; do not assume the checked-in JSON is identical to deployed rules. Add a README, automated rules tests, a documented consent/stop-sharing flow, and sanitized demo data only after the security review.
 
 #### Richardsyops portfolio website
-- The public portfolio repository is now merged to `main`; local automated tests passed 10/10 and JavaScript syntax validation passed.
+- The public portfolio repository is merged to `main`; local automated tests passed 10/10 and JavaScript syntax validation passed.
 - The user manually confirmed the redesigned local site, terminal interactions, and theme switching without errors.
 - GitHub Actions passed on the merge commit.
+- The public site currently contains four project-directory entries and four project case-study routes. Family Location Tracker is intentionally held out; the internal case-study notes contain a fifth, non-public entry.
+- PR #4's original description says five project case-study pages; that count does not match the current public repository tree.
+- PR #6 corrects the Nkiru's Kitchen description so the public portfolio does not claim the unmerged multi-page revision as current functionality. PR #6 CI passed; local browser review is pending.
 - The live deployed site and the full mobile/keyboard/accessibility matrix have not been explicitly confirmed in this audit.
 
-**Decision:** the portfolio foundation is in place. Do not spend time redesigning it again; prioritize evidence and the accuracy of the five case studies.
+**Decision:** the portfolio foundation is in place. Do not redesign it again; prioritize evidence and the accuracy of the case studies.
 
 ## Project-specific checks
 
