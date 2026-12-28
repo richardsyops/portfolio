@@ -63,4 +63,6 @@ This is a planning and portfolio-content repository. Project descriptions must d
 
 ## Public identity
 - Portfolio: https://richardsyops.github.io
+
+The root GitHub Pages entry redirects to this canonical portfolio. This repository remains the internal strategy, case-study, business and career-planning workspace.
 - GitHub: https://github.com/richardsyops
